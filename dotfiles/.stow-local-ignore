@@ -1,0 +1,17 @@
+# Stow built-in defaults (must re-list since this file overrides them)
+^CVS$
+^\.cvsignore$
+^\.svn$
+^_darcs$
+^\.hg$
+^\.git$
+^\.gitignore$
+^\.gitmodules$
+^\.stow-local-ignore$
+^\.stow$
+
+# Handled separately in deploy_configs.sh
+helix/themes
+
+# Template source — not a dotfile
+\.config/rofi/theme\.rasi\.template$

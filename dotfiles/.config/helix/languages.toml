@@ -1,0 +1,28 @@
+# use bash for highlighting bc zsh is not a supported language
+[[ language ]]
+name = "bash"
+shebangs = ["bash", "zsh", "nix-shell"]
+file-types = ["bash", { glob = "common-initextra" }, { glob = "bash-initextra" }, { glob = "zsh-initextra" }, { glob = "*.zsh" }, { glob = "*.sh" } ]
+
+[language-server.clangd]
+command = "clangd"
+args = ["--background-index", 
+        "--header-insertion=iwyu", 
+        "--import-insertions",
+        "--clang-tidy",
+        "--all-scopes-completion", 
+        "--completion-style=detailed", 
+        "--function-arg-placeholders",
+        "--pch-storage=memory"]
+
+[[language]]
+name = "cpp" 
+auto-format = true
+language-servers = [ { name = "clangd" } ]
+formatter = { command = "clang-format", args = ["--style={BasedOnStyle: llvm, ColumnLimit 110 }",
+                      "--assume-filename=cpp.cpp",
+                      "--sort-includes"] }
+
+[[language]]
+name = "markdown"
+formatter = { command = "dprint", args = ["fmt", "--stdin", "md"]}

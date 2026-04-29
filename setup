@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+
+GREEN='\033[0;32m'
+NC='\033[0m'
+
+info() { echo -e "${GREEN}==>${NC} $*"; }
+
+info "=== home-config setup ==="
+info ""
+
+"$SCRIPT_DIR/scripts/instantiate-templates"
+info ""
+"$SCRIPT_DIR/scripts/install_packages"
+info ""
+"$SCRIPT_DIR/scripts/deploy_configs"

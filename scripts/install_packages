@@ -1,0 +1,51 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+REPO_DIR="$(cd "$SCRIPT_DIR/.." && pwd)"
+
+RED='\033[0;31m'
+GREEN='\033[0;32m'
+YELLOW='\033[1;33m'
+NC='\033[0m'
+
+info() { echo -e "${GREEN}==>${NC} $*"; }
+warn() { echo -e "${YELLOW}WARNING:${NC} $*"; }
+error() { echo -e "${RED}ERROR:${NC} $*" >&2; }
+
+build_env() {
+    info "Building nix environment..."
+
+    nix build "$REPO_DIR#" -o "$REPO_DIR/result" || {
+        error "Failed to build environment"
+        exit 1
+    }
+    info "Environment built successfully: ./result"
+}
+
+install_packages() {
+    info "Installing packages to nix profile..."
+
+    local result_path="$REPO_DIR/result"
+    [ -L "$result_path" ] || {
+        error "Nix environment not built yet. Build first."
+        exit 1
+    }
+
+    nix-env --profile "$HOME/.nix-profile" --set "$result_path"
+    info "Packages installed to ~/.nix-profile"
+    info ""
+    info "Run 'hash -r' or restart your terminal to use new packages"
+}
+
+main() {
+    info "Building and installing packages..."
+
+    build_env
+    install_packages
+
+    info ""
+    info "✓ Package installation complete!"
+}
+
+main "$@"

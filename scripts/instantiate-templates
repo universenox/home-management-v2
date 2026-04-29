@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+REPO_DIR="$(cd "$SCRIPT_DIR/.." && pwd)"
+
+info() { echo "==> $*"; }
+
+render() {
+    local template="$1" output="$2"
+    info "Generating $(basename "$output") from $(basename "$template")"
+    [ -f "$output" ] && chmod +w "$output" 2>/dev/null || true
+    jinja2 "$template" "$REPO_DIR/colors.json" > "$output"
+    chmod 444 "$output"
+    info "  → Made read-only (edit .template file instead)"
+}
+
+render "$REPO_DIR/dotfiles/.config/rofi/theme.rasi.template" \
+       "$REPO_DIR/dotfiles/.config/rofi/theme.rasi"
+
+info "Template instantiation complete!"
+info "Generated: dotfiles/.config/rofi/theme.rasi"

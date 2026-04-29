@@ -1,0 +1,211 @@
+{
+  "nodes": {
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1776548001,
+        "narHash": "sha256-ZSK0NL4a1BwVbbTBoSnWgbJy9HeZFXLYQizjb2DPF24=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "b12141ef619e0a9c1c84dc8c684040326f27cdcc",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "nixpkgs": "nixpkgs",
+        "st-anysize": "st-anysize",
+        "st-appsync": "st-appsync",
+        "st-font2": "st-font2",
+        "st-fullscreen": "st-fullscreen",
+        "st-ligatures": "st-ligatures",
+        "zplug-autosuggestions": "zplug-autosuggestions",
+        "zplug-fast-syntax-highlighting": "zplug-fast-syntax-highlighting",
+        "zplug-fzf-source": "zplug-fzf-source",
+        "zplug-fzf-tab": "zplug-fzf-tab",
+        "zplug-nix-shell": "zplug-nix-shell",
+        "zplug-nix-zsh-completions": "zplug-nix-zsh-completions",
+        "zplug-you-should-use": "zplug-you-should-use"
+      }
+    },
+    "st-anysize": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-fGK8Vk8WQ/wjmeIz81ZZpVRJegFH3vVk5HKtiMETsm0=",
+        "type": "file",
+        "url": "https://st.suckless.org/patches/anysize/st-expected-anysize-0.9.diff"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://st.suckless.org/patches/anysize/st-expected-anysize-0.9.diff"
+      }
+    },
+    "st-appsync": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-8kWBYzw7qvrGIC6XYUvu/drZxL6PnDFbDfv89kJhVLI=",
+        "type": "file",
+        "url": "https://st.suckless.org/patches/sync/st-appsync-20200618-b27a383.diff"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://st.suckless.org/patches/sync/st-appsync-20200618-b27a383.diff"
+      }
+    },
+    "st-font2": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-3bYkYm8e3ukVgvjeiCkYpcgGqUWVhwmCqWy56fgC0Yc=",
+        "type": "file",
+        "url": "https://st.suckless.org/patches/font2/st-font2-0.8.5.diff"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://st.suckless.org/patches/font2/st-font2-0.8.5.diff"
+      }
+    },
+    "st-fullscreen": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-wjSGoFuk71q+vWKVpWxMVtJjjim0E5E2VU3igHDrbsw=",
+        "type": "file",
+        "url": "https://st.suckless.org/patches/fullscreen/st-fullscreen-0.8.5.diff"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://st.suckless.org/patches/fullscreen/st-fullscreen-0.8.5.diff"
+      }
+    },
+    "st-ligatures": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-MYQrA67JUzWagRa5+WH4NjAeL+kETxtzrwgyveBvBaI=",
+        "type": "file",
+        "url": "https://st.suckless.org/patches/ligatures/0.9/st-ligatures-20240105-0.9.diff"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://st.suckless.org/patches/ligatures/0.9/st-ligatures-20240105-0.9.diff"
+      }
+    },
+    "zplug-autosuggestions": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1750781703,
+        "narHash": "sha256-KmkXgK1J6iAyb1FtF/gOa0adUnh1pgFsgQOUnNngBaE=",
+        "owner": "zsh-users",
+        "repo": "zsh-autosuggestions",
+        "rev": "85919cd1ffa7d2d5412f6d3fe437ebdbeeec4fc5",
+        "type": "github"
+      },
+      "original": {
+        "owner": "zsh-users",
+        "repo": "zsh-autosuggestions",
+        "type": "github"
+      }
+    },
+    "zplug-fast-syntax-highlighting": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1752660993,
+        "narHash": "sha256-ZihUL4JAVk9V+IELSakytlb24BvEEJ161CQEHZYYoSA=",
+        "owner": "zdharma-continuum",
+        "repo": "fast-syntax-highlighting",
+        "rev": "3d574ccf48804b10dca52625df13da5edae7f553",
+        "type": "github"
+      },
+      "original": {
+        "owner": "zdharma-continuum",
+        "repo": "fast-syntax-highlighting",
+        "type": "github"
+      }
+    },
+    "zplug-fzf-source": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1768398004,
+        "narHash": "sha256-ar025RTlDFWEnE9Ql8WBz4tiBmz1B2tsZiRI2/mVCDI=",
+        "owner": "Freed-Wu",
+        "repo": "fzf-tab-source",
+        "rev": "5463698036f5e23ef275b4b55c42551879ebfab4",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Freed-Wu",
+        "repo": "fzf-tab-source",
+        "type": "github"
+      }
+    },
+    "zplug-fzf-tab": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1773747553,
+        "narHash": "sha256-yvPQyuK4Dw+LkwxrkWTRcw4PIf/79fW61jWbEg8Pe9Y=",
+        "owner": "Aloxaf",
+        "repo": "fzf-tab",
+        "rev": "0983009f8666f11e91a2ee1f88cfdb748d14f656",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Aloxaf",
+        "repo": "fzf-tab",
+        "type": "github"
+      }
+    },
+    "zplug-nix-shell": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1704028593,
+        "narHash": "sha256-Rtg8kWVLhXRuD2/Ctbtgz9MQCtKZOLpAIdommZhXKdE=",
+        "owner": "chisui",
+        "repo": "zsh-nix-shell",
+        "rev": "82ca15e638cc208e6d8368e34a1625ed75e08f90",
+        "type": "github"
+      },
+      "original": {
+        "owner": "chisui",
+        "repo": "zsh-nix-shell",
+        "type": "github"
+      }
+    },
+    "zplug-nix-zsh-completions": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1765577512,
+        "narHash": "sha256-ogDhANf4MpVZn5sWZymT0EIjDMTLSHRGzNjHsw/dX8o=",
+        "owner": "spwhitt",
+        "repo": "nix-zsh-completions",
+        "rev": "d4ae06bedb9a353ac894862d1d83f60ab4e2ccce",
+        "type": "github"
+      },
+      "original": {
+        "owner": "spwhitt",
+        "repo": "nix-zsh-completions",
+        "type": "github"
+      }
+    },
+    "zplug-you-should-use": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1771428101,
+        "narHash": "sha256-a/DNVxD55Bh6AmSh5C4z4JpZM5xUiQgoaFoDgYPQsbo=",
+        "owner": "MichaelAquilina",
+        "repo": "zsh-you-should-use",
+        "rev": "ff371d6a11b653e1fa8dda4e61c896c78de26bfa",
+        "type": "github"
+      },
+      "original": {
+        "owner": "MichaelAquilina",
+        "repo": "zsh-you-should-use",
+        "type": "github"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}

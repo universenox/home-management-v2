@@ -1,0 +1,8 @@
+theme = "base16-gruvbox-material-dark-soft"
+
+[editor]
+rulers = [80, 120]
+true-color = true
+
+[editor.indent-guides]
+render = true

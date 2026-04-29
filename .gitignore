@@ -1,0 +1,6 @@
+# Generated files - don't commit
+result
+*.swp
+*~
+# Template outputs - edit .template files instead
+dotfiles/.config/rofi/theme.rasi
